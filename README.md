@@ -3,5 +3,6 @@ A collaborative FULLSTACK Department Management System build by the three develo
 
 we are making the project that is solving the problem of our teacher.
 Here we are making the management system
+the name of the project is meridian  orbit
 
 
