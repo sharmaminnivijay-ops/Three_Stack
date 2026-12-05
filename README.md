@@ -33,3 +33,59 @@ The main objectives of the Campus Department Management System are:
 
 10. **Secure and User-Friendly System:** To provide a secure, reliable, and easy-to-use interface for all users.
 
+## Features
+
+### A. Admin Module
+- Admin login and authentication
+- Dashboard with departmental statistics
+- Add, update, view, and delete student records
+- Add, update, and manage faculty details
+- Manage departments, courses, and subjects
+- Assign subjects to faculty members
+- Manage notices and announcements
+- Manage user accounts and permissions
+
+### B. Faculty Module
+- Faculty login and dashboard
+- View assigned subjects and classes
+- Manage student attendance
+- View student details
+- Upload assignments and study materials
+- Publish academic notices
+- View and manage class schedules
+
+### C. Student Module
+- Student login and dashboard
+- View personal profile
+- View attendance records
+- View assigned subjects and courses
+- Access assignments and study materials
+- View departmental notices
+- View academic timetable
+
+### D. Attendance Management
+- Mark student attendance
+- View daily and monthly attendance
+- Calculate attendance percentage
+- Generate attendance reports
+
+### E. Academic Management
+- Manage courses and subjects
+- Manage class timetables
+- Maintain academic records
+- Assignment management
+
+### F. Dashboard and Reports
+- Total students count
+- Total faculty count
+- Department-wise statistics
+- Attendance summary
+- Academic reports
+
+### G. Security Features
+- Secure login and logout
+- Role-based authorization
+- Password encryption/hashing
+- Input validation
+- Protected API routes
+
