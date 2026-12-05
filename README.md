@@ -9,3 +9,27 @@ The Campus Department Management System enables administrators, faculty members,
 
 The main purpose of this project is to improve the efficiency, transparency, accuracy, and accessibility of departmental management through a secure and user-friendly digital platform.
 
+## Objectives
+
+The main objectives of the Campus Department Management System are:
+
+1. **Centralized Data Management:** To maintain all departmental information, including student, faculty, and course records, in a centralized database.
+
+2. **Automation of Administrative Tasks:** To reduce manual paperwork and automate routine departmental activities.
+
+3. **Student Management:** To manage student profiles, enrollment details, academic records, and attendance.
+
+4. **Faculty Management:** To maintain faculty information, assigned subjects, and departmental responsibilities.
+
+5. **Attendance Management:** To provide an efficient system for recording, managing, and tracking student attendance.
+
+6. **Academic Management:** To manage courses, subjects, assignments, and academic schedules.
+
+7. **Communication Management:** To provide a platform for sharing departmental notices, announcements, and important updates.
+
+8. **Role-Based Access Control:** To ensure that administrators, faculty members, and students can access only the features permitted to their roles.
+
+9. **Improved Accuracy and Efficiency:** To minimize errors, save time, and improve the overall management of departmental activities.
+
+10. **Secure and User-Friendly System:** To provide a secure, reliable, and easy-to-use interface for all users.
+
